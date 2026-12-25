@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0c0c0b">
+  <title>Warhammer 40,000: Last Standing — скачать для Windows</title>
+  <meta name="description" content="Warhammer 40,000: Last Standing — фанатская roguelite-выживалка. Скачать Portable-сборку для Windows.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="wordmark" href="./" aria-label="Warhammer 40,000: Last Standing — на главную">
+        <span>WARHAMMER 40000</span>
+        <strong>LAST STANDING</strong>
+      </a>
+      <nav>
+        <a id="releasesLink" href="https://github.com/kiraquenn-maker/last-standing-downloads/releases">Релизы ↗</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Фанатская roguelite-выживалка</p>
+          <h1>Один выживший.<br><span>Бесконечные орды.</span></h1>
+          <p class="lead">Десять фракций, шестьдесят командиров и пятнадцать минут, чтобы переломить ход боя. Собирайте оружие, отряды и комбо, отбивайтесь от орд и добирайтесь до финального босса.</p>
+          <div class="actions">
+            <a class="btn primary" id="downloadBtn" href="https://github.com/kiraquenn-maker/last-standing-downloads/releases/latest">
+              Скачать для Windows <span id="btnVersion"></span>
+            </a>
+            <a class="btn ghost" href="#how">Как запустить</a>
+          </div>
+          <p class="release-meta">
+            <strong id="versionLabel">последняя версия</strong>
+            <span id="dateLabel"></span>
+            <span id="sizeLabel">Windows x64 · Portable</span>
+            <span id="buildLabel"></span>
+          </p>
+        </div>
+        <figure class="hero-art">
+          <img src="hero.jpg" width="1280" height="696" alt="Главное меню Warhammer 40,000: Last Standing">
+          <figcaption>Каждый забег — новая карта, новый враг и новый шанс уйти живым.</figcaption>
+        </figure>
+      </section>
+
+      <section class="facts" aria-label="Кратко об игре">
+        <div><b>10</b><span>фракций</span></div>
+        <div><b>60</b><span>командиров</span></div>
+        <div><b>15:00</b><span>до финального босса</span></div>
+        <div><b>1–5</b><span>игроков в коопе</span></div>
+      </section>
+
+      <section class="columns">
+        <article class="panel" id="how">
+          <h2>Первый запуск</h2>
+          <ol class="steps">
+            <li><b>Скачайте файл</b><span>Это один самораспаковывающийся Portable-клиент для Windows 10/11 x64.</span></li>
+            <li><b>Запустите его</b><span>При первом запуске игра распакуется в папку пользователя и сразу откроется. Это может занять немного времени.</span></li>
+            <li><b>Играйте</b><span>В следующий раз хватит запустить тот же файл — повторная распаковка не нужна. Сохранения остаются на компьютере.</span></li>
+          </ol>
+          <p class="note">Если Windows покажет предупреждение SmartScreen — это локальная сборка без цифровой подписи. Нажмите «Подробнее» → «Выполнить в любом случае».</p>
+        </article>
+
+        <article class="panel">
+          <h2>Что нового <small id="newsVersion"></small></h2>
+          <ul class="news" id="notes">
+            <li>Свежая версия уже доступна для скачивания.</li>
+          </ul>
+          <a class="text-link" id="releaseLink" href="https://github.com/kiraquenn-maker/last-standing-downloads/releases/latest">Описание релиза →</a>
+        </article>
+      </section>
+
+      <section class="panel verify">
+        <details>
+          <summary>Проверка файла: имя и SHA-256</summary>
+          <dl>
+            <dt>Файл</dt>
+            <dd><code id="fileName">см. страницу релиза</code></dd>
+            <dt>SHA-256</dt>
+            <dd><code id="sha">см. страницу релиза</code></dd>
+          </dl>
+        </details>
+      </section>
+    </main>
+
+    <footer>
+      <p>Фанатский некоммерческий проект. Не связан с Games Workshop, Relic Entertainment, SEGA или авторами Dawn of War. Все товарные знаки принадлежат их владельцам.</p>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

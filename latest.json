@@ -1,0 +1,21 @@
+{
+  "version": "2.12.2",
+  "tag": "v2.12.2",
+  "date": "2026-12-25",
+  "dateLabel": "25.12.2026",
+  "subtitle": "кооп: отрядные активки всех игроков",
+  "build": "20261225111248",
+  "file": "Warhammer-40000-Last-Standing-v2.12.2-Windows.exe",
+  "size": 1464005901,
+  "sizeLabel": "1,36 ГиБ · Windows x64 · Portable",
+  "sha256": "503B879F9B05A61CB57B70BECD29C5AE0AA6D1E8D7DD9C9FC73AD495ED09E889",
+  "downloadUrl": "https://github.com/kiraquenn-maker/last-standing-downloads/releases/download/v2.12.2/Warhammer-40000-Last-Standing-v2.12.2-Windows.exe",
+  "releaseUrl": "https://github.com/kiraquenn-maker/last-standing-downloads/releases/tag/v2.12.2",
+  "releasesUrl": "https://github.com/kiraquenn-maker/last-standing-downloads/releases",
+  "notes": [
+    "Отрядные активки снова работают у всех игроков в коопе — урон в статистике больше не перекашивается.",
+    "Временные баффы героя и эффекты Chaos теперь принадлежат своему командиру.",
+    "Баланс, карточки и тексты не менялись."
+  ],
+  "generatedAt": "2026-12-25T11:48:29.105Z"
+}
