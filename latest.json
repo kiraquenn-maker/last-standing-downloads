@@ -1,21 +1,21 @@
 {
-  "version": "2.12.2",
-  "tag": "v2.12.2",
+  "version": "2.13.0",
+  "tag": "v2.13.0",
   "date": "2026-12-25",
   "dateLabel": "25.12.2026",
-  "subtitle": "кооп: отрядные активки всех игроков",
-  "build": "20261225111248",
-  "file": "Warhammer-40000-Last-Standing-v2.12.2-Windows.exe",
-  "size": 1464005901,
+  "subtitle": "оркские карточки: боевые эффекты, союзные баффы, триггеры и числа",
+  "build": "20261225143707",
+  "file": "Warhammer-40000-Last-Standing-v2.13.0-Windows.exe",
+  "size": 1464015841,
   "sizeLabel": "1,36 ГиБ · Windows x64 · Portable",
-  "sha256": "503B879F9B05A61CB57B70BECD29C5AE0AA6D1E8D7DD9C9FC73AD495ED09E889",
-  "downloadUrl": "https://github.com/kiraquenn-maker/last-standing-downloads/releases/download/v2.12.2/Warhammer-40000-Last-Standing-v2.12.2-Windows.exe",
-  "releaseUrl": "https://github.com/kiraquenn-maker/last-standing-downloads/releases/tag/v2.12.2",
+  "sha256": "887A2B8D674E28EE0EFE27BF0446EFF1D2631EE16FF16ABFF061A8877190EC0D",
+  "downloadUrl": "https://github.com/kiraquenn-maker/last-standing-downloads/releases/download/v2.13.0/Warhammer-40000-Last-Standing-v2.13.0-Windows.exe",
+  "releaseUrl": "https://github.com/kiraquenn-maker/last-standing-downloads/releases/tag/v2.13.0",
   "releasesUrl": "https://github.com/kiraquenn-maker/last-standing-downloads/releases",
   "notes": [
-    "Отрядные активки снова работают у всех игроков в коопе — урон в статистике больше не перекашивается.",
-    "Временные баффы героя и эффекты Chaos теперь принадлежат своему командиру.",
-    "Баланс, карточки и тексты не менялись."
+    "Все оркские карточки получили обещанные боевые эффекты: союзные баффы, лечение, рывки, захваты, цепные разряды и финальные удары.",
+    "Триггеры и числа приведены к карточкам: 36 проблемных отрядов закрыты, 28 работавших без замечаний не переделывались.",
+    "Анимации и движение отрядов из v2.12.3 сохранены; исправления проверены новым боевым зондом 133/133."
   ],
-  "generatedAt": "2026-12-25T11:57:10.472Z"
+  "generatedAt": "2026-12-26T12:02:25.492Z"
 }
