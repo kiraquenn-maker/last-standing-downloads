@@ -1,21 +1,21 @@
 {
-  "version": "2.13.0",
-  "tag": "v2.13.0",
-  "date": "2026-12-25",
-  "dateLabel": "25.12.2026",
-  "subtitle": "оркские карточки: боевые эффекты, союзные баффы, триггеры и числа",
-  "build": "20261225143707",
-  "file": "Warhammer-40000-Last-Standing-v2.13.0-Windows.exe",
-  "size": 1464015841,
+  "version": "2.13.1",
+  "tag": "v2.13.1",
+  "date": "2026-12-26",
+  "dateLabel": "26.12.2026",
+  "subtitle": "компактный оркский HUD только для героев Орков",
+  "build": "20261226141054",
+  "file": "Warhammer-40000-Last-Standing-v2.13.1-Windows.exe",
+  "size": 1464875142,
   "sizeLabel": "1,36 ГиБ · Windows x64 · Portable",
-  "sha256": "887A2B8D674E28EE0EFE27BF0446EFF1D2631EE16FF16ABFF061A8877190EC0D",
-  "downloadUrl": "https://github.com/kiraquenn-maker/last-standing-downloads/releases/download/v2.13.0/Warhammer-40000-Last-Standing-v2.13.0-Windows.exe",
-  "releaseUrl": "https://github.com/kiraquenn-maker/last-standing-downloads/releases/tag/v2.13.0",
+  "sha256": "71D41035587AA4A222F42C65DB1A96E4296B366C62B46628EDD9F4F98FEE0C58",
+  "downloadUrl": "https://github.com/kiraquenn-maker/last-standing-downloads/releases/download/v2.13.1/Warhammer-40000-Last-Standing-v2.13.1-Windows.exe",
+  "releaseUrl": "https://github.com/kiraquenn-maker/last-standing-downloads/releases/tag/v2.13.1",
   "releasesUrl": "https://github.com/kiraquenn-maker/last-standing-downloads/releases",
   "notes": [
-    "Все оркские карточки получили обещанные боевые эффекты: союзные баффы, лечение, рывки, захваты, цепные разряды и финальные удары.",
-    "Триггеры и числа приведены к карточкам: 36 проблемных отрядов закрыты, 28 работавших без замечаний не переделывались.",
-    "Анимации и движение отрядов из v2.12.3 сохранены; исправления проверены новым боевым зондом 133/133."
+    "Компактный оркский HUD теперь в игре — только у героев Орков: портрет, имя, HP и ровно 6 оружий + 6 отрядов.",
+    "Оркский таймер, миникарта, счёт, XP и временные баффы. Остальные 9 фракций сохраняют прежний HUD.",
+    "Локальный кооп и LAN: Орк видит свой HUD, союзник другой фракции — прежний. 48 PASS, регрессии OK."
   ],
-  "generatedAt": "2026-12-26T12:02:25.492Z"
+  "generatedAt": "2026-12-26T14:18:10.795Z"
 }
