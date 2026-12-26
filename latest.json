@@ -1,21 +1,21 @@
 {
-  "version": "2.13.1",
-  "tag": "v2.13.1",
+  "version": "2.14.0",
+  "tag": "v2.14.0",
   "date": "2026-12-26",
   "dateLabel": "26.12.2026",
-  "subtitle": "компактный оркский HUD только для героев Орков",
-  "build": "20261226141054",
-  "file": "Warhammer-40000-Last-Standing-v2.13.1-Windows.exe",
-  "size": 1464875142,
+  "subtitle": "автообновление Portable и отмена папки для друзей",
+  "build": "20261226150607",
+  "file": "Warhammer-40000-Last-Standing-v2.14.0-Windows.exe",
+  "size": 1464884207,
   "sizeLabel": "1,36 ГиБ · Windows x64 · Portable",
-  "sha256": "71D41035587AA4A222F42C65DB1A96E4296B366C62B46628EDD9F4F98FEE0C58",
-  "downloadUrl": "https://github.com/kiraquenn-maker/last-standing-downloads/releases/download/v2.13.1/Warhammer-40000-Last-Standing-v2.13.1-Windows.exe",
-  "releaseUrl": "https://github.com/kiraquenn-maker/last-standing-downloads/releases/tag/v2.13.1",
+  "sha256": "ECF2E579F99764AB73D4F394E53EBC59FB5312E166D6B1553A3E268241257C24",
+  "downloadUrl": "https://github.com/kiraquenn-maker/last-standing-downloads/releases/download/v2.14.0/Warhammer-40000-Last-Standing-v2.14.0-Windows.exe",
+  "releaseUrl": "https://github.com/kiraquenn-maker/last-standing-downloads/releases/tag/v2.14.0",
   "releasesUrl": "https://github.com/kiraquenn-maker/last-standing-downloads/releases",
   "notes": [
-    "Компактный оркский HUD теперь в игре — только у героев Орков: портрет, имя, HP и ровно 6 оружий + 6 отрядов.",
-    "Оркский таймер, миникарта, счёт, XP и временные баффы. Остальные 9 фракций сохраняют прежний HUD.",
-    "Локальный кооп и LAN: Орк видит свой HUD, союзник другой фракции — прежний. 48 PASS, регрессии OK."
+    "Игра сама проверяет обновления при запуске и показывает плашку с прогрессом загрузки.",
+    "Новая Portable-версия скачивается в фоне, проверяется по SHA-256 и ставится по кнопке «Перезапустить и обновить».",
+    "Раздаётся только один Portable EXE: отдельная папка для друзей отменена."
   ],
-  "generatedAt": "2026-12-26T14:18:10.795Z"
+  "generatedAt": "2026-12-26T15:16:41.612Z"
 }
